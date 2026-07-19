@@ -27,7 +27,7 @@ Q5: What sector is the largest average emitter of CO2 state-wide?
 
 ## Hypotheses
 
-- Top emitters are likely municipalities with high population density and major ccities/event hubs
+- Top emitters are likely municipalities with high population density and major cities/event hubs
 - Higher emissions are more influenced by factors such as population or vehicle usage
 - Population size likely has an impact on CO2 emissions per metric tons
 - Highest-emitting municipalities are more likely to be large cities than more rural areas
@@ -38,3 +38,17 @@ Q5: What sector is the largest average emitter of CO2 state-wide?
 ## Methodology
 
 - Loaded and queried database into MySQL Workbench to extract data and key insights
+- Utilized window functions such as ROW_NUMBER and NTILE in SQL to determine highest-emitting counties and municipalities
+- Developed multiple Tableau dashboards, using visuals such as scatterplots and bar charts to display primary factors of emissions
+
+## Key Insights
+- The highest-emitting municipality is Linden City, which has a notably high population density and is a major historical industrial hub
+- 
+- Population size does have a correlation with rising CO2 emissions; the highest-emitting counties have a populace of well over 800,000
+- Large cities dominated among the highest-emitters; the lowest were consistently found in rural counties, such as Sussex
+-,Commercial & Industrial Electricity did indeed make up the largest share of emissions, with the natural gas sector not far behind
+
+## Visualizations
+
+## Conclusions
+-
