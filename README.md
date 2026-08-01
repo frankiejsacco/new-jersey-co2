@@ -50,5 +50,10 @@ Q5: What sector is the largest average emitter of CO2 state-wide?
 
 ## Visualizations
 
+![Dashboard 1](dashboard1.png)  
+
+![Dashboard 2](dashboard2.png)  
+
+![Dashboard 3](dashboard3.png)  
 ## Conclusions
 -
